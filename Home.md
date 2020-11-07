@@ -2,7 +2,7 @@
 
 - [MacOS](https://github.com/hpcsc/dotfiles/wiki/MacOS-Setup)
 - [Ubuntu](https://github.com/hpcsc/dotfiles/wiki/Ubuntu-Setup)
-- Fedora
+- [Fedora](https://github.com/hpcsc/dotfiles/wiki/Fedora-Setup)
 
 ## Common checklist after setup
 
