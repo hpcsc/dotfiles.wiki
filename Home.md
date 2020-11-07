@@ -1,6 +1,6 @@
 ## Instructions to setup a new machine are below:
 
-- MacOS
+- [MacOS](https://github.com/hpcsc/dotfiles/wiki/MacOS-Setup)
 - Ubuntu
 - Fedora
 
