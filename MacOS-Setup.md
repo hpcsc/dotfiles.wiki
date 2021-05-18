@@ -30,3 +30,5 @@
 
 - Install .NET Core, Authy, Boostnote, Jetbrains Toolbox, Path Finder, KeepingYouAwake, Spectacle, Bartender, Flux, Kap, Alfred
 - Enable "Use F1, F2, etc keys as standard function keys" in Keyboard settings
+- Copy public and private SSH keys to `~/.ssh` and make sure they're set to `600`
+- Remap Capslock to Ctrl (Keyboard settings -> Modifier Keys)
