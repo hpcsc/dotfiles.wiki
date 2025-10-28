@@ -74,7 +74,7 @@ and execute `touch ~/.git_allowed_signers && echo "$(git config --get user.email
         mkdir ~/Library/Application\ Support/JetBrains/GoLandX.X/colors
         cp ~/Dropbox/Tools/Jetbrains/GruvboxDarkHard.icls ~/Library/Application\ Support/JetBrains/GoLandX.X/colors
         ```
-- Install [Rectangle](https://rectangleapp.com/), import settings from Dropbox
-- Docker, .NET, KeepingYouAwake, Rectangle, Bartender, Kap, Flameshot, 1Password
+- Install [Loop](https://github.com/MrKai77/Loop), import settings from Dropbox
+- Docker, .NET, Tailscale, [Caffeinate](https://github.com/LennardKittner/Caffeinate), [Zettlr](https://www.zettlr.com), Bartender, Kap, Shottr, 1Password
 - Enable `Use F1, F2, etc keys as standard function keys` in Keyboard settings
 - Remap Capslock to Ctrl (Keyboard settings -> Modifier Keys)
